@@ -1,0 +1,39 @@
+Module,#,Slot,NewFile,recordId,OriginalFile,CommentPreview
+Administration,1,Attachment 1,Administration_1__Attachment1.png,recfcf6JhlPTXKxBI,image27.png,Not accepted Gachibowli project invitation still able to see
+Administration,1,Attachment 2,Administration_1__Attachment2.png,recfcf6JhlPTXKxBI,image28.png,Not accepted Gachibowli project invitation still able to see
+Administration,11,Attachment 1,Administration_11__Attachment1.png,recNA3qvbTPUY1oZ4,image31.png,Default sort order for roles should be higher-to-lower privi
+Administration,12,Attachment 1,Administration_12__Attachment1.png,recptz7f9P89LZ6f5,image32.png,Other users from a partner company should also have the opti
+Administration,14,Attachment 1,Administration_14__Attachment1.png,recv6kQIHY2UPGrMo,image33.png,"Need a message above ""Get Started"" → ""Don't have an account?"
+Administration,15,Attachment 1,Administration_15__Attachment1.png,recKaWIyd1CC38lyK,image34.png,Instead of two options we can just have a Sign-up wizard wit
+Administration,2,Attachment 1,Administration_2__Attachment1.png,recpFJivUAP2S8PZn,image29.png,Role on top right side should be context specific
+Administration,4,Attachment 1,Administration_4__Attachment1.png,recQvmoueumT9vTAr,image30.png,Just comma-separated emails should work when copy-pasting fr
+Comments,1,Attachment 1,Comments_1__Attachment1.png,recn6Pqtw9GnHzl9F,image17.png,Comment text is getting duplicated
+Comments,4,Attachment 1,Comments_4__Attachment1.png,recW7OBkbkO0p81UO,image18.png,Previously added comment on the file is there but the markup
+Comments,6,Attachment 1,Comments_6__Attachment1.png,recVqqbKIn5ceYIyG,image19.png,Document comments should be able to open the document viewer
+Documents,1,Attachment 1,Documents_1__Attachment1.png,reca5Y6guz2TGoepO,image1.png,"Non pdf/image are not showing preview. Also, we need ensure "
+Documents,11,Attachment 1,Documents_11__Attachment1.png,recD4z7IJvuP1toua,image9.png,"If an object (file, model, package, etc.) is viewed/opened, "
+Documents,2,Attachment 1,Documents_2__Attachment1.png,rectltWT3xgIuaOAb,image2.png,Viewer role should not have download/archive permission.
+Documents,3,Attachment 1,Documents_3__Attachment1.png,rec7FUt9rwLlzDeo6,image3.png,File uploaded in documents during Contributor role is no lon
+Documents,4,Attachment 1,Documents_4__Attachment1.png,recFBIeJt6d3zJJuL,image4.png,"When document rendering fails, there is no option to still s"
+Documents,4,Attachment 2,Documents_4__Attachment2.png,recFBIeJt6d3zJJuL,image5.png,"When document rendering fails, there is no option to still s"
+Documents,5,Attachment 1,Documents_5__Attachment1.png,recHyawBW2AS3UpkE,image6.png,Zooming beyond 75% doesn’t work.
+Documents,6,Attachment 1,Documents_6__Attachment1.png,recMR9CWbmqKzZWQI,image7.png,"When zoomed out, the pins are going outside the picture."
+Documents,9,Attachment 1,Documents_9__Attachment1.png,recQitCWluTlRP11D,image8.png,Clicking archive shows a 'do you want to delete?' popup inst
+Home,1,Attachment 1,Home_1__Attachment1.png,rec6eP4ZlkA5Vk3o8,image20.png,Need option to collapse comments
+Home,10,Attachment 1,Home_10__Attachment1.png,recjv2gQNNuBIN8g4,image24.png,Withdraw and Resubmit doesn’t work. Need more info doesn’t s
+Home,11,Attachment 1,Home_11__Attachment1.png,recJ1Ncqq9mwjE1mM,image25.png,Withdraw Comments is a placeholder. I am unable to update it
+Home,12,Attachment 1,Home_12__Attachment1.png,recMtvxuQT0ooiixh,image26.png,Withdraw did nothing post wirthdrawing.  Resubmit doesn’t do
+Home,2,Attachment 1,Home_2__Attachment1.png,recsN5Ptz45XKlLeu,image21.png,"If I preview a document & come back to it again, it still sh"
+Home,3,Attachment 1,Home_3__Attachment1.png,recAT7d0kIhpgsguA,image22.png,When user send back with Need more info than preview is fail
+Home,4,Attachment 1,Home_4__Attachment1.png,recjBs8ePmfF2mwHj,image23.png,Shared with me doesn’t show right numbers till I click on it
+Models,1,Attachment 1,Models_1__Attachment1.png,recYQGwzJlcUcaYsO,image35.png,"I am able to Archive a file , Upload a file while in Viewer "
+Models,1,Attachment 2,Models_1__Attachment2.png,recYQGwzJlcUcaYsO,image36.png,"I am able to Archive a file , Upload a file while in Viewer "
+Models,4,Attachment 1,Models_4__Attachment1.png,recnoC5sKWlmnDzx5,image37.png,xeokit status shows queued/processing but the model can alre
+Models,7,Attachment 1,Models_7__Attachment1.png,recEFn47VAN9J37dU,image38.png,"Models should also have status (shared, checked out, etc.) a"
+Packages,1,Attachment 1,Packages_1__Attachment1.png,recQ9VumxFgUfRcKO,image10.png,I created a package and uploaded a model in that package. Th
+Packages,2,Attachment 1,Packages_2__Attachment1.png,recl28zhCcHJlF8md,image11.png,If I click on documents & click on models again the uploaded
+Packages,3,Attachment 1,Packages_3__Attachment1.png,recmvLcKBRO2eMCEI,image12.png,Viewer role is able to create package by selecting multiple 
+Packages,4,Attachment 1,Packages_4__Attachment1.png,rec6t655hoqVuR5cj,image13.png,With contributor role I am not able to create package in Gac
+Packages,5,Attachment 1,Packages_5__Attachment1.png,rechDcutzKZyAh2K5,image14.png,Able to create package in Viewer role in Pujara
+Packages,6,Attachment 1,Packages_6__Attachment1.png,recQBip6jpRTTQW0x,image15.png,On contributor I cannot see users
+Packages,7,Attachment 1,Packages_7__Attachment1.png,recRqre5r8vCVvIqN,image16.png,"Package actions (approve, reject, etc.) are not allowed with"
